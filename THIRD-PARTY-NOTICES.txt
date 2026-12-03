@@ -1,0 +1,15 @@
+PSX Ultimate Framework 1.0 | THIRD-PARTY NOTICES / AVISOS DE TERCEIROS
+
+ENGLISH
+Unity Editor is required for both editions. Universal Render Pipeline (URP) and Scriptable Render Pipeline Core are external dependencies of the URP edition only, installed separately. The Built-in edition uses Unity’s Built-in Render Pipeline. Unity UI is used by the camcorder; TextMesh Pro is optional. Their respective Unity package licenses apply: https://unity.com/legal. The framework license does not replace those terms.
+
+Home Video is an optional user-supplied font. The original archive supplied for development contains CC0 1.0 Universal; see Assets/PSXFramework/Documentation/FONT-HOME-VIDEO-CC0.txt. Font binaries are not included. If you install third-party fonts or other resources, comply with their own terms. CC0 rights are not restricted by the framework license.
+
+Independent project; not affiliated with or endorsed by Sony, PlayStation or Unity. Third-party marks belong to their respective owners.
+
+PORTUGUÊS
+Unity Editor é necessário para ambas as edições. Universal Render Pipeline (URP) e Scriptable Render Pipeline Core são dependências externas apenas da edição URP, instaladas separadamente. A edição Built-in utiliza o pipeline Built-in da Unity. A filmadora usa Unity UI; TextMesh Pro é opcional. Aplicam-se as licenças dos respectivos pacotes Unity: https://unity.com/legal. A licença do framework não substitui esses termos.
+
+Home Video é uma fonte opcional fornecida pelo usuário. O arquivo original consultado no desenvolvimento contém CC0 1.0 Universal; veja Assets/PSXFramework/Documentation/FONT-HOME-VIDEO-CC0.txt. Os binários não acompanham o pacote. Se instalar fontes ou outros recursos de terceiros, respeite seus termos. A licença do framework não restringe os direitos conferidos pelo CC0.
+
+Projeto independente, sem vínculo ou endosso da Sony, PlayStation ou Unity. Marcas de terceiros pertencem aos respectivos titulares.
